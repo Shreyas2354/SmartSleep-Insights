@@ -2,6 +2,8 @@
 
 Welcome to SmartSleep Insights! This is a web application designed to help you track your daily sleep habits and get personalized recommendations to improve your sleep quality using the power of AI.
 
+**🚀 [Live Demo](https://smart-sleep-insights.vercel.app/)**
+
 ## What it does
 
 This app provides a user-friendly interface to:
